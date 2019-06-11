@@ -7,10 +7,15 @@ The app is consists with followings:
 * 4 Tabs - home, flashcard, quiz, settings
 * ending - ad inventory
 
-## Home
-## Flashcard
-## Quiz
-## Settings
+## Home Data
+* current level
+* study records for each level
+* point
+* badges
+
+## Flashcard Data
+## Quiz Data
+## Settings Data
 
 # Data APIs
 ## Home Data APIs
