@@ -8,10 +8,11 @@ The app is consists with followings:
 * ending - ad inventory
 
 ## Home Data
-* current level
-* study records for each level
-* point
-* badges
+* current level (예: 1)
+* coverage percentage of current level (예: 50)
+* levels and status (예: 1, 기초, 0/1/2)
+  * status 0: not studied, 1: studied but not finished, 2: studied and finished
+* point (예: 100)
 
 ## Flashcard Data
 ## Quiz Data
