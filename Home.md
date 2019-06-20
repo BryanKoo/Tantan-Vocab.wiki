@@ -1,7 +1,7 @@
 Welcome to the Tantan-Vocab wiki!
 # Process of studying vocabulary
 1. Selection of level to study words
-2. Scanning of word/sentence pairs to find new words to study (analogy: reading text book of the chosen level)
+2. Scanning of word/sentence pairs to find new words to study (analogy: reading course book of the chosen level)
 3. Reviewing new words (analogy: looking up the word in a dictionary)
 4. Solving quiz (analogy: taking daily mini-test)
 5. Taking mid-term exam and get feedback whether to keep going or change level
