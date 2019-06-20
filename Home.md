@@ -26,31 +26,34 @@ Other additional data is maintained by the app due to following reasons.
     * status 0: not studied, 1: studied but not completed, 2: completed
   * point: [point earned today, total point earned]
 * db data
-  * study stats for a level: [number of shown words, number of discarded words, number of total words]
+  * study stats for a level: [number of discarded words, number of words to review, number of total words]
+    * number of scanned words = number of discarded words + number of words to review
 
 ## Flashcard data
 * app data
   * current level: 1 ~ 6 (0 means none selected)
   * card session info: [current level, session_type, session_cnt, card_cnt, lastword_id]
     * session_type: card scan / card review
-  * card action : [word_id, action]
-    * action 0: discard 1: 
+  * scan action : [word_id, action]
+    * action 0: discard 1: keep
   * point: [point earned today, total point earned]
 * db data
   * card info: [word_id, word, pos, meaning, example]
-  * study stats for a level - [number of shown words, number of discarded words, number of total words]
+  * study stats for a level - [number of discarded words, number of words to review, number of total words]
+    * number of scanned words = number of discarded words + number of words to review
 
 ## Quiz data
 * app data
   * current level: 1 ~ 6 (0 means none)
   * quiz session info: [current level, session_type, session_cnt, quiz_cnt, lastword_id]
-    * session_type: quiz_review, quiz_midtest, quiz_finaltest
+    * session_type 0: quiz_review, 1: quiz_midtest, 2: quiz_finaltest
   * quiz action : [word_id, 1/2/3]
     * action 0: incorrect 1: correct
   * point: [point earned today, total point earned]
 * db data
   * quiz info: [word_id, question, choice1, choice2, choice3, answer_pos]
-  * study stats for a level - [number of shown words, number of discarded words, number of total words]
+  * study stats for a level - [number of discarded words, number of words to review, number of total words]
+    * number of scanned words = number of discarded words + number of words to review
 
 ## Settings data
 To be added later.
