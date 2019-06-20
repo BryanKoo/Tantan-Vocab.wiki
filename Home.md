@@ -1,26 +1,35 @@
 Welcome to the Tantan-Vocab wiki!
 
 # Information Architecture and Data Overview
-The app is consists with followings:
+The app is consists with following elements:
 * splash - fade-in logo
 * one-time tutorial - image slides
 * 4 Tabs - home, flashcard, quiz, settings
 * ending - ad inventory
 
+The basic data of the app is the word database.
+The data for preparing flashcard and quiz should be maintained by the database.
+Thus each result of word study should be saved in the database. (not shown, discarded, kept and discarded, answered)
+Other additional data is maintained by the app due to following reasons.
+* The app should know the basic data about levels (number of levels, level titles)
+* The app should have all the process & logic about how to teach (showing sentences, reviewing with cards, reviewing with quiz, tests)
+* The app should save and restore the state of the app in short time.
+
 ## Home Data
-* app data
+* app state data
   * current level: 1 ~ 6 (0 means none)
   * levels and status: [[1, 0/1/2], [2, 0/1/2], [3, 0/1/2], [4, 0/1/2], [5, 0/1/2], [6, 0/1/2]]
     * status 0: not studied, 1: studied but not completed, 2: completed
   * point: [point earned today, total point earned]
 * db data
-  * record for current level: [number of shown words, number of discarded words, number of total words]
+  * study state for a level: [number of shown words, number of discarded words, number of total words]
 
 ## Flashcard Data
 * app data
-  * current level: 1 ~ 6 (0 means none)
+  * current level: 1 ~ 6 (0 means none selected)
   * card session info: [current level, session_type, session_cnt, card_cnt, lastword_id]
-  * card action : [word_id, 0/1]
+    * session_type: showing / reviewing
+  * card action : [word_id, action]
     * action 0: discard 1: 
   * point: [point earned today, total point earned]
 * db data
