@@ -15,9 +15,9 @@ The app is consists with following elements:
 * ending - ad inventory
 
 ## Word database and data
-The basic data of the app is the word database.
+The basic data of the app is the word/sentence database.
 The data for preparing flashcard and quiz should be maintained by the database.
-Thus each result of word study should be saved in the database. (not shown, discarded, kept and discarded, answered)
+Thus each result of word study should be saved in the database. (not shown, discarded, kept then discarded, answered)
 
 ## Other study data
 Other additional data is maintained by the app due to following reasons.
