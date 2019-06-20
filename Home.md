@@ -1,5 +1,5 @@
 Welcome to the Tantan-Vocab wiki!
-# Process of teaching/studying vocabulary
+# Process of studying vocabulary
 1. Selection of level to study words
 2. Scanning of word/sentence pairs (analogy: reading sentences of the chosen level)
 3. Reviewing words (analogy: looking up the word in a dictionary)
