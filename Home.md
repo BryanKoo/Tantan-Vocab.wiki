@@ -32,7 +32,7 @@ Other additional data is maintained by the app due to following reasons.
 * app data
   * current level: 1 ~ 6 (0 means none selected)
   * card session info: [current level, session_type, session_cnt, card_cnt, lastword_id]
-    * session_type: showing / reviewing
+    * session_type: card scan / card review
   * card action : [word_id, action]
     * action 0: discard 1: 
   * point: [point earned today, total point earned]
@@ -44,6 +44,7 @@ Other additional data is maintained by the app due to following reasons.
 * app data
   * current level: 1 ~ 6 (0 means none)
   * quiz session info: [current level, session_type, session_cnt, quiz_cnt, lastword_id]
+    * session_type: quiz_review, quiz_midtest, quiz_finaltest
   * quiz action : [word_id, 1/2/3]
     * action 0: incorrect 1: correct
   * point: [point earned today, total point earned]
