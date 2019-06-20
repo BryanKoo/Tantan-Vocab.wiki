@@ -9,7 +9,7 @@ The app is consists with following elements:
 
 The basic data of the app is the word database.
 The data for preparing flashcard and quiz should be maintained by the database.
-Thus each result of word study should be saved in the database. (not shown, discarded, kept and discarded, answered)
+Thus each result of word study should be saved in the database. (not shown, discarded, kept and discarded, answered)  
 Other additional data is maintained by the app due to following reasons.
 * The app should know the basic data about levels (number of levels, level titles)
 * The app should have all the process & logic about how to teach (showing sentences, reviewing with cards, reviewing with quiz, tests)
