@@ -10,7 +10,7 @@ The app is consists with followings:
 ## Home Data
 * app data
   * current level: 1 ~ 6 (0 means none)
-  * levels and status: [[1, 0/1/2], [2, 0/1/2], [3, 0/1/2], [4, 0/1/2], [5, 0/1/2], [6, 0/1/2]
+  * levels and status: [[1, 0/1/2], [2, 0/1/2], [3, 0/1/2], [4, 0/1/2], [5, 0/1/2], [6, 0/1/2]]
     * status 0: not studied, 1: studied but not completed, 2: completed
   * point: [point earned today, total point earned]
 * db data
