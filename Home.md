@@ -1,4 +1,11 @@
 Welcome to the Tantan-Vocab wiki!
+# Process of teaching/studying vocabulary
+1. Selection of word level
+2. Scanning of words (analogy: reading sentences of the chosen level)
+3. Reviewing words (analogy: looking up word with dictionary for new words)
+4. Solving quiz (analogy: taking daily quiz)
+5. Taking mid-term exam and get feedback whether to keep going or change level
+6. Taking final exam and get feedback whether completed studying words or not
 
 # Information Architecture and Data Overview
 The app is consists with following elements:
